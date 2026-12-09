@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Routez — Personal Driving Atlas</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 56px 22px 84px;
+      line-height: 1.6;
+      background: #080b12;
+      color: #f8fafc;
+    }
+    @media (prefers-color-scheme: light) {
+      body { background: #f8fafc; color: #0f172a; }
+      .card { background: #ffffff; border-color: rgba(15,23,42,0.1); }
+      .muted { color: #64748b; }
+    }
+    .hero { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+    .icon {
+      width: 64px; height: 64px; border-radius: 16px;
+      background: #0b0f17; border: 1px solid rgba(255,255,255,0.14);
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+      box-shadow: 0 10px 26px rgba(0,0,0,0.35);
+    }
+    h1 { font-size: 30px; letter-spacing: -0.025em; margin: 0; }
+    .muted { color: #94a3b8; font-size: 14.5px; margin: 2px 0 0; }
+    .card {
+      background: #111622;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      padding: 20px 22px;
+      margin: 18px 0;
+    }
+    h2 { font-size: 17px; margin: 0 0 8px; }
+    p { margin: 0 0 10px; }
+    p:last-child { margin-bottom: 0; }
+    a { color: #fb7185; text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="icon">
+      <svg viewBox="0 0 100 100" width="56" height="56">
+        <defs><linearGradient id="tl" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#be123c" stop-opacity="0.12"/><stop offset="55%" stop-color="#e11d48"/><stop offset="100%" stop-color="#fb7185"/></linearGradient></defs>
+        <path d="M14 83 C36 74, 38 42, 61 36" fill="none" stroke="url(#tl)" stroke-width="6.5" stroke-linecap="round"/>
+        <path d="M30 89 C52 80, 53 48, 77 42" fill="none" stroke="url(#tl)" stroke-width="6.5" stroke-linecap="round"/>
+        <line x1="59" y1="35.4" x2="79" y2="42.6" stroke="#fff" stroke-width="4.4" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div>
+      <h1>Routez</h1>
+      <p class="muted">Save your favorite driving roads. Built for iOS.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>About Routez</h2>
+    <p>Routez is a clean, map-first iOS app for car and driving enthusiasts to save favorite road stretches, customize route colors, drop custom-icon waypoints, and launch turn-by-turn directions in Apple Maps or Google Maps.</p>
+  </div>
+
+  <div class="card">
+    <h2>Support</h2>
+    <p>Need help or want to share feedback? Open an issue in our public support tracker or contact us anytime:</p>
+    <ul>
+      <li><a href="https://github.com/Evanyl/routez-site/issues">Submit Feedback or Bug Report</a></li>
+      <li><a href="./privacy.html">Privacy Policy</a></li>
+    </ul>
+  </div>
+
+  <p class="muted" style="margin-top:28px;">Map data © Apple MapKit &amp; OpenStreetMap contributors.</p>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Routez — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 48px 22px 80px;
+      line-height: 1.6;
+      background: #0b0f17;
+      color: #f1f5f9;
+    }
+    @media (prefers-color-scheme: light) {
+      body { background: #f8fafc; color: #0f172a; }
+      .card { background: #ffffff; border-color: rgba(15,23,42,0.1); }
+      .muted { color: #64748b; }
+    }
+    h1 { font-size: 28px; letter-spacing: -0.02em; margin-bottom: 6px; }
+    h2 { font-size: 17px; margin-top: 28px; margin-bottom: 8px; }
+    .muted { color: #94a3b8; font-size: 14px; }
+    .card {
+      background: #131926;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin: 22px 0;
+    }
+    a { color: #fb7185; }
+  </style>
+</head>
+<body>
+  <h1>Routez Privacy Policy</h1>
+  <p class="muted">Effective Date: December 9, 2026</p>
+
+  <div class="card">
+    <strong>Short version:</strong> Routez stores your saved roads and pins exclusively on your device. We do not collect, sell, or share your personal data, and there are no ads or third-party analytics trackers.
+  </div>
+
+  <h2>1. Data Stored on Your Device</h2>
+  <p>Your saved road sections, custom colors, road names, waypoints/pins, and preferred navigation app setting are stored locally on your iPhone using Apple SwiftData and UserDefaults. Deleting the app removes this data from your device.</p>
+
+  <h2>2. Location Access</h2>
+  <p>Routez requests “While Using the App” location access strictly so you can center the map on your current location. Your GPS location is never uploaded to our servers or shared with third parties.</p>
+
+  <h2>3. Map &amp; Road Geometry Services</h2>
+  <p>To display maps, search places, and snap selected stretches onto drivable roads, Routez communicates directly from your device with:</p>
+  <ul>
+    <li><strong>Apple MapKit</strong> (maps, place search, and Apple Maps directions handoff), governed by Apple’s Privacy Policy.</li>
+    <li><strong>OpenFreeMap / OpenStreetMap</strong> public vector map tiles to download local road geometry around roads you mark. No personal identifiers or location history are attached to tile requests.</li>
+    <li><strong>Google Maps</strong> (optional, only if you choose Google Maps when tapping Directions).</li>
+  </ul>
+
+  <h2>4. Contact</h2>
+  <p>Questions about privacy? Visit our <a href="./index.html">Support Page</a> or open a ticket at <a href="https://github.com/Evanyl/routez-site/issues">github.com/Evanyl/routez-site/issues</a>.</p>
+</body>
+</html>
