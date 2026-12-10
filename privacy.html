@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Routez — Privacy Policy</title>
   <style>
-    :root { color-scheme: light dark; }
+    :root { color-scheme: dark light; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
       max-width: 680px;
@@ -30,7 +30,7 @@
       padding: 18px 20px;
       margin: 22px 0;
     }
-    a { color: #fb7185; }
+    a { color: #00D4FF; }
   </style>
 </head>
 <body>
@@ -38,24 +38,31 @@
   <p class="muted">Effective Date: December 9, 2026</p>
 
   <div class="card">
-    <strong>Short version:</strong> Routez stores your saved roads and pins exclusively on your device. We do not collect, sell, or share your personal data, and there are no ads or third-party analytics trackers.
+    <strong>Short version:</strong> Routez is private by default. All of your saved roads, lists, and pins work locally on your iPhone with no account required. If you optionally sign in with Apple or Google to share public lists with friends, we store only what is needed to power your profile and synced lists—never passwords, never ads, and never third-party tracking.
   </div>
 
-  <h2>1. Data Stored on Your Device</h2>
-  <p>Your saved road sections, custom colors, road names, waypoints/pins, and preferred navigation app setting are stored locally on your iPhone using Apple SwiftData and UserDefaults. Deleting the app removes this data from your device.</p>
+  <h2>1. Local On-Device Storage (No Account Required)</h2>
+  <p>By default, your saved road segments, custom pins, list names, and app preferences are stored locally on your iPhone. You can use Routez's core mapping, road marking, elevation profiles, and turn-by-turn directions handoff without creating an account.</p>
 
-  <h2>2. Location Access</h2>
-  <p>Routez requests “While Using the App” location access strictly so you can center the map on your current location. Your GPS location is never uploaded to our servers or shared with third parties.</p>
-
-  <h2>3. Map &amp; Road Geometry Services</h2>
-  <p>To display maps, search places, and snap selected stretches onto drivable roads, Routez communicates directly from your device with:</p>
+  <h2>2. Optional Social Accounts (Sign in with Apple &amp; Google)</h2>
+  <p>If you choose to sign in using Sign in with Apple or Sign in with Google, we authenticate you passwordlessly through Supabase Auth and store the minimum account data required for Socials:</p>
   <ul>
-    <li><strong>Apple MapKit</strong> (maps, place search, and Apple Maps directions handoff), governed by Apple’s Privacy Policy.</li>
-    <li><strong>OpenFreeMap / OpenStreetMap</strong> public vector map tiles to download local road geometry around roads you mark. No personal identifiers or location history are attached to tile requests.</li>
-    <li><strong>Google Maps</strong> (optional, only if you choose Google Maps when tapping Directions).</li>
+    <li><strong>Account identifiers:</strong> A unique user ID, your chosen public <code>@handle</code>, display name, optional short bio, and avatar icon/color.</li>
+    <li><strong>Synced lists &amp; routes:</strong> Lists default to <strong>Private</strong> (accessible only to your account via database Row Level Security). Only lists you explicitly mark <strong>Public</strong> are visible on your profile or shareable with friends.</li>
+    <li><strong>Friendships &amp; safety actions:</strong> Friend requests, accepted friendships, user blocks, and user-submitted abuse/content reports for moderation.</li>
   </ul>
 
-  <h2>4. Contact</h2>
-  <p>Questions about privacy? Visit our <a href="./index.html">Support Page</a> or open a ticket at <a href="https://github.com/Evanyl/routez-site/issues">github.com/Evanyl/routez-site/issues</a>.</p>
+  <h2>3. Permanent In-App Account Deletion</h2>
+  <p>You can permanently delete your Routez cloud account at any time directly inside the app via <strong>Profile &rarr; Delete Account</strong>. Deleting your account immediately removes your authentication record, profile, synced cloud lists, roads, and friendships from our servers while leaving your locally saved iPhone roads intact.</p>
+
+  <h2>4. Location &amp; Map Services</h2>
+  <p>Routez requests "When In Use" location permission solely to center the map on your current position and launch turn-by-turn directions in Apple Maps or Google Maps. We do not track or store your live location history on our servers.</p>
+  <p>To snap highlighted stretches to real roads and display elevation profiles, Routez requests public map tiles from OpenFreeMap / OpenStreetMap and public elevation data from Open-Meteo for the visible road coordinates.</p>
+
+  <h2>5. No Ads, No Data Sales, No Third-Party Tracking</h2>
+  <p>Routez contains no advertisements, no third-party ad SDKs, and no cross-app tracking. We never sell or rent your personal information.</p>
+
+  <h2>6. Contact</h2>
+  <p>Questions or privacy requests? Contact us via our <a href="https://evanyl.github.io/routez-site/">Support page</a>.</p>
 </body>
 </html>
